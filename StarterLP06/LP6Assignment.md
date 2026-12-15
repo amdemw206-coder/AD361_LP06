@@ -8,8 +8,8 @@ Three things that might go wrong:
 
 Exploring BookingForm.tsx by launching the site locally to discover what potential errors could occur in booking a stay.
 
-| What I Tried | What Happened | What I Decided to Try Next |
-| :--- | :--- | :--- | 
+| What I Tried                                | What Happened                                        | What I Decided to Try Next           |
+| ------------------------------------------- | ---------------------------------------------------- | ------------------------------------ |
 | Regular booking w/ 1 guest                  | Booking confirmed, displayed in "Bookings" page      | Test "Rental" input                  |
 | Trying to configure "Rental" pull-down menu | The pull-down menu doesn't display any options       | Test "Guest" input ranges            |
 | Testing "Guest" numbers that are < 1        | Got an error: "value must be >= 1"                   | Test "Guest" input ranges            |

@@ -1,14 +1,14 @@
 ### Step 1 (Error Guessing Analysis of BookingForm.tsx)
 Three things that might go wrong: 
-(i) "Number of guests" input has a minimum of 1 guest, but there is no upper limit. There might be an issue if you try to book a rental with an unreasonable amount of guests 
-(ii) "Date" input doesn't have guardrails for booking for dates that aren't possible (e.g. booking in 2025-02-04 when the current date is 2026-11-13). Bookings would make almost no sense if there's no limit to the range of dates
-(iii) "Rental" input doesn't have anything in the <select> tag, the dropdown rendered on the page doesn't have any options. Creating bookings will lead to the Rental field being an empty string.
+- "Number of guests" input has a minimum of 1 guest, but there is no upper limit. There might be an issue if you try to book a rental with an unreasonable amount of guests 
+- "Date" input doesn't have guardrails for booking for dates that aren't possible (e.g. booking in 2025-02-04 when the current date is 2026-11-13). Bookings would make almost no sense if there's no limit to the range of dates
+- "Rental" input doesn't have anything in the <select> tag, the dropdown rendered on the page doesn't have any options. Creating bookings will lead to the Rental field being an empty string.
 
 ### Step 2 (Exploratory Testing)
 
 Exploring BookingForm.tsx by launching the site locally to discover what potential errors could occur in booking a stay.
 
-| What I Tried                                | What Happened                                        | What I Decided to Try Next           |
+| What I Tried | What Happened | What I Decided to Try Next |
 | :--- | :--- | :--- | 
 | Regular booking w/ 1 guest                  | Booking confirmed, displayed in "Bookings" page      | Test "Rental" input                  |
 | Trying to configure "Rental" pull-down menu | The pull-down menu doesn't display any options       | Test "Guest" input ranges            |
@@ -28,7 +28,6 @@ Exploring BookingForm.tsx by launching the site locally to discover what potenti
 | Booking shouldn't confirm if "Number of Guests" is < 1      | Passed                | Trying to confirm booking resulted in the error: "Value must be greater than or equal to 1" |
 
 ### Step 4 (Acceptance Testing) 
-
 | Given, When, Then                                                                                                                          | Result  | Notes                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | -------------------------------- |
 | Given I am on the booking form, when I fill out every input and confirm booking, then the reservation should appear in my list of bookings | Passed  | N/A                              |

@@ -17,7 +17,7 @@ Exploring BookingForm.tsx by launching the site locally to discover what potenti
 | Booking dates that already passed           | Booking confirmed, displayed in "Bookings" page      |                                      |
 
 
-## Step 3 (Checklist-Based Testing)
+### Step 3 (Checklist-Based Testing)
 
 | Check                                                       | Result                | Notes                                                                                       |
 | ----------------------------------------------------------- | --------------------- | ------------------------------------------------------------------------------------------- |
@@ -27,7 +27,8 @@ Exploring BookingForm.tsx by launching the site locally to discover what potenti
 | Booking shouldn't confirm if "Date" isn't filled            | Passed                | Trying to confirm booking resulted in the error: "Please fill out this field"               |
 | Booking shouldn't confirm if "Number of Guests" is < 1      | Passed                | Trying to confirm booking resulted in the error: "Value must be greater than or equal to 1" |
 
-## Step 4 (Acceptance Testing) 
+### Step 4 (Acceptance Testing) 
+
 | Given, When, Then                                                                                                                          | Result  | Notes                            |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | -------------------------------- |
 | Given I am on the booking form, when I fill out every input and confirm booking, then the reservation should appear in my list of bookings | Passed  | N/A                              |

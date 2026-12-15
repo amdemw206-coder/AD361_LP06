@@ -14,7 +14,7 @@ Exploring BookingForm.tsx by launching the site locally to discover what potenti
 | Trying to configure "Rental" pull-down menu | The pull-down menu doesn't display any options       | Test "Guest" input ranges            |
 | Testing "Guest" numbers that are < 1        | Got an error: "value must be >= 1"                   | Test "Guest" input ranges            |
 | Testing "Guest" numbers that are > 100      | Booking confirmed, displayed in "Bookings" page      | Test "Date" input ranges             |
-| Booking dates that already passed           | Booking confirmed, displayed in "Bookings" page      |                                      |
+| Booking dates that already passed           | Booking confirmed, displayed in "Bookings" page      |  N/A                                 |
 
 
 ### Step 3 (Checklist-Based Testing)
